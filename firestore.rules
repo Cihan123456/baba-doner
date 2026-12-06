@@ -65,7 +65,7 @@ service cloud.firestore {
   }
   match /menu/current {
    allow read: if true;
-   allow create, update: if request.auth != null && request.auth.uid == 'REPLACE_WITH_ADMIN_UID' &&
+   allow create, update: if request.auth != null && request.auth.uid == 'SIJnWCoZ2HOOsMAbTA424FSyAF43' &&
       request.resource.data.keys().hasOnly(['prices','updatedAt']) &&
       request.resource.data.updatedAt == request.time && validPrices(request.resource.data.prices);
    allow delete: if false;
