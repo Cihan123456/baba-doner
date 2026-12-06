@@ -3,3 +3,11 @@
 .price span{-webkit-text-stroke:.012em currentColor}
 
 .price,.price span{line-height:.78}
+
+/* BD-001: one complete page per visible viewport, without cropping. */
+body:has(> #menu){overflow:hidden;overscroll-behavior:none}
+#menu{height:100vh;height:100dvh;overflow-y:auto;overflow-x:hidden;scroll-snap-type:y mandatory;overscroll-behavior-y:contain;scrollbar-width:none;scroll-behavior:auto;background:#100b07}
+#menu::-webkit-scrollbar{display:none}
+#menu>.slide{height:100%;width:100%;display:grid;place-items:center;scroll-snap-align:start;scroll-snap-stop:always;overflow:hidden;flex:none}
+#menu .page{width:min(100%,calc(100vh * var(--page-ratio, .5628)));width:min(100%,calc(100dvh * var(--page-ratio, .5628)));margin:0}
+body:has(> #menu)>.consent:not([hidden]){position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:100%;background:#17100bf5;z-index:30}
