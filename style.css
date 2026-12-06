@@ -11,3 +11,12 @@ body:has(> #menu){overflow:hidden;overscroll-behavior:none}
 #menu>.slide{height:100%;width:100%;display:grid;place-items:center;scroll-snap-align:start;scroll-snap-stop:always;overflow:hidden;flex:none}
 #menu .page{width:min(100%,calc(100vh * var(--page-ratio, .5628)));width:min(100%,calc(100dvh * var(--page-ratio, .5628)));margin:0}
 body:has(> #menu)>.consent:not([hidden]){position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:100%;background:#17100bf5;z-index:30}
+
+/* BD-001 V3: match the established mobile portrait behavior of Gurme Pilav.
+   All price and link overlays remain in the same percentage coordinate space. */
+@media (orientation:portrait) and (max-width:768px){
+  #menu{width:100%;max-width:none}
+  #menu>.slide{min-height:100%}
+  #menu .page{width:100%;height:100%;min-width:0;min-height:0}
+  #menu .page>img{width:100%;height:100%;object-fit:fill}
+}
