@@ -1,0 +1,1 @@
+{"name": "BABA DÖNER Dijital Menü", "short_name": "Baba Döner", "start_url": "./index.html", "display": "standalone", "background_color": "#100b07", "theme_color": "#100b07", "icons": [{"src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png"}]}
